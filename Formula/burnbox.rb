@@ -7,28 +7,28 @@
 class Burnbox < Formula
   desc "Server-blind, one-time secret sharing (burn-after-reading)"
   homepage "https://github.com/kfet/burnbox"
-  version "0.1.17"
+  version "0.1.18"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kfet/burnbox/releases/download/v0.1.17/burnbox-0.1.17-darwin-arm64.tar.gz"
-      sha256 "49b1e7b779e501846ed5a2d86337d2fdb3174b2c4398d58c521c72df76fc754b"
+      url "https://github.com/kfet/burnbox/releases/download/v0.1.18/burnbox-0.1.18-darwin-arm64.tar.gz"
+      sha256 "de07b5f1670387fab528139f1b1d2f860ce9a8d8dc5767aefa04ef49eb3900fb"
     end
     on_intel do
-      url "https://github.com/kfet/burnbox/releases/download/v0.1.17/burnbox-0.1.17-darwin-amd64.tar.gz"
-      sha256 "f45404499b198a1262ef6ab021e1cf85ebba1e2b493b7cba54bc83f1ce51dbcd"
+      url "https://github.com/kfet/burnbox/releases/download/v0.1.18/burnbox-0.1.18-darwin-amd64.tar.gz"
+      sha256 "de90c2743a21eba4c43edc15de639f56841402d1ac6ae7f1207c8321f36e404d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kfet/burnbox/releases/download/v0.1.17/burnbox-0.1.17-linux-arm64.tar.gz"
-      sha256 "2ccfb5fcf8983346f0e86a17b1974ed6efe358a70c70e9c359cbe4d12482bae6"
+      url "https://github.com/kfet/burnbox/releases/download/v0.1.18/burnbox-0.1.18-linux-arm64.tar.gz"
+      sha256 "caa1c31e5f796bef8d1ef5bdd895eab0733e8fb3b1ab162f40be1c28ac918154"
     end
     on_intel do
-      url "https://github.com/kfet/burnbox/releases/download/v0.1.17/burnbox-0.1.17-linux-amd64.tar.gz"
-      sha256 "a1f824d2a5057dc25e5ec239d904a688b74e3041f6f1acf11b53297a9fb12f95"
+      url "https://github.com/kfet/burnbox/releases/download/v0.1.18/burnbox-0.1.18-linux-amd64.tar.gz"
+      sha256 "806830f63ddf9830739f294d2ce2cc3de88d0cc8980f89e788ec05e1cb04d27e"
     end
   end
 
