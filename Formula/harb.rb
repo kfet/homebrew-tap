@@ -7,28 +7,28 @@
 class Harb < Formula
   desc "Self-hosted RSS server speaking the Google Reader API dialect"
   homepage "https://github.com/kfet/harb"
-  version "0.23.0"
+  version "0.23.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kfet/harb/releases/download/v0.23.0/harb-0.23.0-darwin-arm64.tar.gz"
-      sha256 "d11a425d934fa22c4df1b9d7122678bbb2144c4ddab9e6ec4c918dba7435fde7"
+      url "https://github.com/kfet/harb/releases/download/v0.23.1/harb-0.23.1-darwin-arm64.tar.gz"
+      sha256 "7da24388d1ed75525105f718937c91bdaedb7f05ffb49e12b310df39cdeaec96"
     end
     on_intel do
-      url "https://github.com/kfet/harb/releases/download/v0.23.0/harb-0.23.0-darwin-amd64.tar.gz"
-      sha256 "d5a6e16ff7c7ee89df8072f87d36a9c211e7e898188e3c11903c0628d0f44d62"
+      url "https://github.com/kfet/harb/releases/download/v0.23.1/harb-0.23.1-darwin-amd64.tar.gz"
+      sha256 "acae036a78dbd2a82fb0b02e34ab92b0204c3092425dd245973c1f4ef4865bf1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kfet/harb/releases/download/v0.23.0/harb-0.23.0-linux-arm64.tar.gz"
-      sha256 "789bb27e5ebe3fe0cc88c2b173feecb9b32b396317b963dee6a625fae49125e9"
+      url "https://github.com/kfet/harb/releases/download/v0.23.1/harb-0.23.1-linux-arm64.tar.gz"
+      sha256 "4b0bade3eaa9de59cfa27ef98abc57bc754e048ef617f527ece5d4e4710d8a93"
     end
     on_intel do
-      url "https://github.com/kfet/harb/releases/download/v0.23.0/harb-0.23.0-linux-amd64.tar.gz"
-      sha256 "fcff403628e42c380b2651b0446ecd3544b083dc40608ec5b5555de23a013f30"
+      url "https://github.com/kfet/harb/releases/download/v0.23.1/harb-0.23.1-linux-amd64.tar.gz"
+      sha256 "6e1f8f248ab2ffa52ae49d5b71ebe5c3677b44f306bcce43476136c4d5f6f178"
     end
   end
 
